@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Reddit Polls Redirector",
+  "version": "1.0.0",
+  "description": "Automatically redirects reddit.com/r/polls/... links to sh.reddit.com/r/polls/... for the shreddit voting interface.",
+  "icons": {
+    "48": "icon.svg",
+    "96": "icon.svg",
+    "128": "icon.svg"
+  },
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "*://reddit.com/*",
+    "*://www.reddit.com/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_polls_redirect",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "action": {
+    "default_icon": "icon.svg",
+    "default_title": "Reddit Polls Redirector",
+    "default_popup": "popup.html"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "reddit-polls-redirector@local",
+      "strict_min_version": "113.0"
+    }
+  }
+}

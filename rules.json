@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "transform": {
+          "host": "sh.reddit.com"
+        }
+      }
+    },
+    "condition": {
+      "urlFilter": "||reddit.com/r/polls/*",
+      "requestDomains": [
+        "reddit.com",
+        "www.reddit.com"
+      ],
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  }
+]

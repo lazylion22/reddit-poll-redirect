@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141416"/>
+      <stop offset="100%" stop-color="#0a0a0c"/>
+    </linearGradient>
+    <!-- Reddit Orange Gradient -->
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7a00"/>
+      <stop offset="100%" stop-color="#ff4500"/>
+    </linearGradient>
+    <!-- Muted Gray Gradient -->
+    <linearGradient id="grayGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3f3f46"/>
+      <stop offset="100%" stop-color="#18181b"/>
+    </linearGradient>
+    <!-- Glow Filter -->
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Base Rounded Container with Glassmorphism Border -->
+  <rect x="4" y="4" width="120" height="120" rx="32" fill="url(#bgGrad)" stroke="#ff4500" stroke-width="2" stroke-opacity="0.8" />
+
+  <!-- Connecting Redirect Curved Arrow -->
+  <path d="M 38,44 C 38,20 90,20 90,36" fill="none" stroke="url(#orangeGrad)" stroke-width="4.5" stroke-linecap="round" />
+  <polygon points="90,38 95,28 85,28" fill="#ff4500" transform="rotate(135 90 36)" />
+
+  <!-- Left Node (Standard Reddit) -->
+  <circle cx="38" cy="52" r="14" fill="url(#grayGrad)" stroke="#52525b" stroke-width="1.5" />
+  <text x="38" y="57" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="bold" fill="#a1a1aa" text-anchor="middle">r</text>
+
+  <!-- Right Node (Shreddit - Glowing) -->
+  <circle cx="90" cy="52" r="16" fill="url(#orangeGrad)" stroke="#ff4500" stroke-width="1.5" filter="url(#glow)" />
+  <text x="90" y="57" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="black" fill="#ffffff" text-anchor="middle">sh</text>
+
+  <!-- Poll Graphic at the Bottom -->
+  <g transform="translate(0, 10)">
+    <!-- Bar 1 (Muted) -->
+    <rect x="34" y="68" width="30" height="8" rx="4" fill="#27272a" />
+    <!-- Bar 2 (Active orange) -->
+    <rect x="34" y="80" width="60" height="8" rx="4" fill="url(#orangeGrad)" />
+    <circle cx="94" cy="84" r="3" fill="#ffffff" />
+    <!-- Bar 3 (Muted) -->
+    <rect x="34" y="92" width="42" height="8" rx="4" fill="#27272a" />
+  </g>
+</svg>

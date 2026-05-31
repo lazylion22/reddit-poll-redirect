@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reddit Polls Redirector</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="logo-container">
+        <img src="icon.svg" class="logo" alt="Logo">
+      </div>
+      <div class="title-container">
+        <h1>Reddit Polls</h1>
+        <p class="subtitle">sh.reddit Redirector</p>
+      </div>
+    </div>
+    
+    <div class="divider"></div>
+    
+    <div class="status-container">
+      <span class="status-label">Status</span>
+      <div class="status-badge" id="statusBadge">
+        <span class="status-dot"></span>
+        <span class="status-text" id="statusText">Loading</span>
+      </div>
+    </div>
+    
+    <div class="control-box">
+      <div class="control-details">
+        <span class="control-title">Auto-Redirect</span>
+        <span class="control-desc">Redirect /r/polls to sh.reddit</span>
+      </div>
+      <label class="switch-container">
+        <input type="checkbox" id="redirectToggle">
+        <span class="slider"></span>
+      </label>
+    </div>
+    
+    <div class="footer">
+      <button id="openPollsBtn" class="action-btn">
+        <span>Visit r/polls</span>
+        <svg viewBox="0 0 24 24" class="btn-icon"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
